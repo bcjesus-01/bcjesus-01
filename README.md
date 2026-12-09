@@ -36,7 +36,7 @@ Gosto de ver uma ideia sair do papel e chegar ao usuário: do tratamento dos dad
 
 | 🎓 **300+** | 📚 **60+** | 🧪 **25/26 · 13/20** | 🎤 **700+** | 🤝 **80** |
 |:---:|:---:|:---:|:---:|:---:|
-| usuários no assistente virtual do CACIC | documentos oficiais na base do RAG | acertos no conjunto de desenvolvimento e no held-out | participantes na 23ª Sinform | voluntários coordenados |
+| alunos ativos de Ciência da Computação, público do assistente | documentos oficiais na base do RAG | acertos no conjunto de desenvolvimento e no held-out | participantes na 23ª Sinform | voluntários coordenados |
 
 </div>
 
@@ -104,7 +104,7 @@ xychart-beta
     </td>
     <td width="50%" valign="top">
       <h4>🚲 <a href="https://github.com/bcjesus-01/case_analise_empresarial">Case de Vendas em Power BI</a></h4>
-      Relatório mensal de vendas com duas visões (operacional semanal e executiva mensal), pipeline em Power Query e medidas em DAX.<br/>
+      Case hipotético: relatório mensal de vendas com duas visões (operacional semanal e executiva mensal), pipeline em Power Query e medidas em DAX.<br/>
       Conclusão: os descontos consomem a margem, e um teto de desconto pode aumentar o lucro sem vender mais.<br/><br/>
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
       <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" alt="DAX" />
@@ -138,12 +138,12 @@ timeline
     03/2026 : Presidente do CACIC (UESC)
             : Coordenação da 23ª Sinform, com 700+ participantes e patrocínio da iFood
     04/2026 : Cientista de dados voluntário no Centro de Biotecnologia e Genética
-            : Dados do DATASUS sobre tuberculose e arboviroses
+            : Dados do SINAN (DATASUS) sobre tuberculose em Ilhéus e Itabuna
     06/2026 : Diretoria de Marketing (Automação) na Life Jr.
             : Fluxos em n8n integrados ao WhatsApp
-    2026 : Bolsista de Iniciação Científica (PROIC/UESC e FAPESB)
-         : Modelos preditivos para sífilis congênita na Bahia
-         : Monitor de Programação (Python e C), bolsista PID
+    11/2026 : Bolsista de Iniciação Científica (PROIC/UESC e FAPESB)
+            : Modelos preditivos para sífilis congênita na Bahia, hoje no primeiro ciclo (extração e estruturação dos dados)
+    2026 : Monitor de Programação (Python e C), bolsista PID
          : 3º lugar no Campeonato de Programação Universitária da UESC
 ```
 
